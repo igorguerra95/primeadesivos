@@ -1,11 +1,17 @@
 import { Product } from '../types';
+import imgHero from '../assets/images/hero_interiores_prime_1795796846148.jpg';
+import imgEnvelopamento from '../assets/images/cat_envelopamento_moveis_1795796846252.jpg';
+import imgPeliculas from '../assets/images/cat_peliculas_arquitetonicas_1795796847415.jpg';
+import imgDecorativo from '../assets/images/cat_vinil_decorativo_1795796589224.jpg';
+import imgPpf from '../assets/images/cat_ppf_superficies_1795796847167.jpg';
+import imgStudio from '../assets/images/studio_interiores_prime_1795796848276.jpg';
 
-export const IMG_HERO = '/src/assets/images/hero_interiores_prime_1795796846148.jpg';
-export const IMG_ENVELOPAMENTO = '/src/assets/images/cat_envelopamento_moveis_1795796846252.jpg';
-export const IMG_PELICULAS = '/src/assets/images/cat_peliculas_arquitetonicas_1795796847415.jpg';
-export const IMG_DECORATIVO = '/src/assets/images/cat_vinil_decorativo_1795796589224.jpg';
-export const IMG_PPF = '/src/assets/images/cat_ppf_superficies_1795796847167.jpg';
-export const IMG_STUDIO = '/src/assets/images/studio_interiores_prime_1795796848276.jpg';
+export const IMG_HERO = imgHero;
+export const IMG_ENVELOPAMENTO = imgEnvelopamento;
+export const IMG_PELICULAS = imgPeliculas;
+export const IMG_DECORATIVO = imgDecorativo;
+export const IMG_PPF = imgPpf;
+export const IMG_STUDIO = imgStudio;
 
 export const INITIAL_PRODUCTS: Product[] = [
   {
